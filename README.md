@@ -60,9 +60,6 @@ This is a client-side volleyball prototype. It has no server, shared database, l
 
 After pushing the project, open **Settings → Pages** in the repository. Under **Build and deployment**, choose **Deploy from a branch**, select the `main` branch and `/ (root)`, then save. GitHub Pages will publish the static app; add the resulting URL to the **Live demo** section at the top of this README. Since data is stored in `localStorage`, each visitor gets their own browser-local records.
 
-## Project team
-
-Team NetForge: Vikas Singh, Sidharth Murmu, Sudhanshu Rai, and Suraj Singh Aswal.
 
 ## Repository layout
 
