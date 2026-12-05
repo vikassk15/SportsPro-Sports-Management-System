@@ -1,0 +1,141 @@
+{
+  "teams": [
+    {
+      "id": "a",
+      "name": "Doon Spikers"
+    },
+    {
+      "id": "b",
+      "name": "Himalayan Hawks"
+    },
+    {
+      "id": "c",
+      "name": "Garhwal Giants"
+    },
+    {
+      "id": "d",
+      "name": "Rishikesh Rockets"
+    }
+  ],
+  "players": [],
+  "matches": [
+    {
+      "id": "m0",
+      "teamA": "a",
+      "teamB": "d",
+      "date": "2026-12-10",
+      "time": "10:00",
+      "status": "Completed",
+      "sets": [
+        [
+          25,
+          20
+        ],
+        [
+          25,
+          22
+        ],
+        [
+          25,
+          18
+        ]
+      ]
+    },
+    {
+      "id": "m1",
+      "teamA": "b",
+      "teamB": "c",
+      "date": "2026-12-10",
+      "time": "12:00",
+      "status": "Completed",
+      "sets": [
+        [
+          25,
+          23
+        ],
+        [
+          20,
+          25
+        ],
+        [
+          25,
+          21
+        ],
+        [
+          25,
+          19
+        ]
+      ]
+    },
+    {
+      "id": "m2",
+      "teamA": "a",
+      "teamB": "c",
+      "date": "2026-12-11",
+      "time": "10:00",
+      "status": "Completed",
+      "sets": [
+        [
+          22,
+          25
+        ],
+        [
+          25,
+          20
+        ],
+        [
+          18,
+          25
+        ],
+        [
+          25,
+          23
+        ],
+        [
+          15,
+          12
+        ]
+      ]
+    },
+    {
+      "id": "m3",
+      "teamA": "d",
+      "teamB": "b",
+      "date": "2026-12-11",
+      "time": "12:00",
+      "status": "Completed",
+      "sets": [
+        [
+          25,
+          15
+        ],
+        [
+          25,
+          17
+        ],
+        [
+          25,
+          20
+        ]
+      ]
+    },
+    {
+      "id": "m4",
+      "teamA": "a",
+      "teamB": "b",
+      "date": "2026-12-12",
+      "time": "10:00",
+      "status": "Upcoming",
+      "sets": []
+    },
+    {
+      "id": "m5",
+      "teamA": "c",
+      "teamB": "d",
+      "date": "2026-12-12",
+      "time": "12:00",
+      "status": "Upcoming",
+      "sets": []
+    }
+  ]
+}
