@@ -76,7 +76,4 @@ SportsPro/
 │   ├── SportsProAnalytics.java
 │   └── ScoringTests.java
 ├── assets/screenshots/
-└── docs/
-    ├── SportsPro_Updated_Project_Report.pdf
-    └── SportsPro_Presentation.pptx
 ```
